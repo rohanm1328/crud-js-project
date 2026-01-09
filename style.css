@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+*{
+    font-family: "Nunito Sans", sans-serif;
+}
+
+/* Page background */
+body {
+    background: linear-gradient(135deg, #e0f7fa, #f1f8ff);
+}
+
+/* Header */
+header {
+    letter-spacing: 1px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Form card style */
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Form labels */
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Input focus effect */
+.form-control:focus {
+    border-color: #0dcaf0;
+    box-shadow: 0 0 0 0.15rem rgba(13, 202, 240, 0.3);
+}
+
+/* Buttons spacing */
+button {
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+/* Update button color tweak */
+.btn-primary {
+    background-color: #0d6efd;
+}
+
+/* Table container */
+.col-sm-8 {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Table styling */
+.table thead {
+    background-color: #0dcaf0;
+    color: #ffffff;
+}
+
+.table tbody tr {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect on rows */
+.table tbody tr:hover {
+    background-color: #e3f2fd;
+}
+
+/* Table cells */
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Mobile responsive spacing */
+@media (max-width: 576px) {
+    header {
+        font-size: 1.4rem;
+    }
+
+    form {
+        margin-bottom: 20px;
+    }
+}
